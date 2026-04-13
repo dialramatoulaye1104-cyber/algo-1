@@ -1,0 +1,37 @@
+Algorithme Somme_Distincts
+
+Variables :
+    T1, T2 : tableaux d'entiers
+    n1, n2, i, j, somme : entier
+    trouve : booléen
+
+Début
+    somme ← 0
+
+    Pour i ← 0 à n1 - 1 faire
+        trouve ← faux
+        Pour j ← 0 à n2 - 1 faire
+            Si T1[i] = T2[j] alors
+                trouve ← vrai
+            FinSi
+        FinPour
+        Si trouve = faux alors
+            somme ← somme + T1[i]
+        FinSi
+    FinPour
+
+    Pour i ← 0 à n2 - 1 faire
+        trouve ← faux
+        Pour j ← 0 à n1 - 1 faire
+            Si T2[i] = T1[j] alors
+                trouve ← vrai
+            FinSi
+        FinPour
+        Si trouve = faux alors
+            somme ← somme + T2[i]
+        FinSi
+    FinPour
+
+    Afficher somme
+
+Fin
